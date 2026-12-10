@@ -19,7 +19,7 @@ Repositori ini mendokumentasikan kumpulan sertifikasi, *digital badge*, dan ring
 ### 1. Introduction to Distributed SQL
 
 <p align="center">
-  <img src="sertifikat/introduction-to-distributed-sql.png" alt="Introduction to Distributed SQL" width="240"/>
+ <img width="400" height="400" alt="a93bf3f2-b686-4952-8f10-9670f1c80cc9" src="https://github.com/user-attachments/assets/85aea7c1-44bd-4b33-ace2-a0c229e2a337" />
 </p>
 
 * **Penerbit:** Yugabyte University
@@ -34,7 +34,7 @@ Repositori ini mendokumentasikan kumpulan sertifikasi, *digital badge*, dan ring
 ### 2. Practitioner: Introduction to YugabyteDB
 
 <p align="center">
-  <img src="sertifikat/introduction-to-yugabytedb-practitioner.png" alt="YugabyteDB Practitioner: Introduction to YugabyteDB" width="240"/>
+<img width="400" height="400" alt="a93bf3f2-b686-4952-8f10-9670f1c80cc9" src="https://github.com/user-attachments/assets/a4deb770-2156-4a7c-a7d6-a7bf07f51340" />
 </p>
 
 * **Penerbit:** Yugabyte University
