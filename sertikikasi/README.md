@@ -11,8 +11,8 @@ Repositori ini mendokumentasikan kumpulan sertifikasi, *digital badge*, dan ring
 
 | No | Judul Sertifikat / Badge | Penerbit | Tanggal | Verifikasi |
 | :- | :--- | :--- | :--- | :--- |
-| 1 | Introduction to Distributed SQL | Yugabyte University | Desember 2026 | [Link Verifikasi](ISI_LINK_KREDENSIAL_1) |
-| 2 | **Practitioner: Introduction to YugabyteDB** | Yugabyte University | Desember 2026 | [Link Verifikasi](ISI_LINK_KREDENSIAL_2) |
+| 1 | Introduction to Distributed SQL | Yugabyte University | Desember 2026 | [Link Verifikasi](https://www.credential.net/07a6f65c-ae18-4440-8222-1d903c472c8c#acc.PKJCqyjs) |
+| 2 | **Practitioner: Introduction to YugabyteDB** | Yugabyte University | Desember 2026 | [Link Verifikasi](https://www.credential.net/2d1787b6-e318-4366-ae78-53660768d071#acc.fnGJ8wPb) |
 
 ---
 
