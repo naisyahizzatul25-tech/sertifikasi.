@@ -34,7 +34,7 @@ Repositori ini mendokumentasikan kumpulan sertifikasi, *digital badge*, dan ring
 ### 2. Practitioner: Introduction to YugabyteDB
 
 <p align="center">
-<img width="400" height="400" alt="a93bf3f2-b686-4952-8f10-9670f1c80cc9" src="https://github.com/user-attachments/assets/a4deb770-2156-4a7c-a7d6-a7bf07f51340" />
+<img width="400" height="400" alt="b4683819-76ff-4142-8130-e7a72e739459" src="https://github.com/user-attachments/assets/6d2703c7-094d-4b60-b5eb-aa4a74a2ddc9" />
 </p>
 
 * **Penerbit:** Yugabyte University
